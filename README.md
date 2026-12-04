@@ -1,5 +1,7 @@
 # PhotoCraft MX Keypad
 
+![Logitech MX Creative Keypad displaying the PhotoCraft tool icons](https://github.com/user-attachments/assets/e3ab95cd-77f9-4e53-a7cc-c2206b27c75e)
+
 Two pages of editing tools and layer controls for the Logitech MX Creative Keypad on macOS, with original icons and English or Czech labels. The Czech profile was tested on a physical keypad with PhotoCraft 0.23.1.
 
 ![Both keypad pages with English labels](PhotoCraft%20MX%202%20EN.png)
