@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<photoshop-keyboard-shortcuts version="4" filename="$$$/FileName/Presets/KeyboardCustomization/PhotoCraft MX 2=PhotoCraft MX 2">
+  <command name="Fit on Screen" pc-id="view.fitOnScreen" kind="static">
+    <shortcut>Cmd+0</shortcut>
+    <shortcut>Cmd+Opt+Shift+G</shortcut>
+  </command>
+  <tool name="Move Tool" pc-id="tools.select.move">V</tool>
+  <tool name="Brush Tool" pc-id="tools.select.brush">B</tool>
+  <tool name="Spot Healing Brush Tool" pc-id="tools.select.spotHealing">J</tool>
+  <tool name="Quick Selection Tool" pc-id="tools.select.quickSelection">N</tool>
+  <tool name="Lasso Tool" pc-id="tools.select.lasso">L</tool>
+  <command name="Brush Settings" pc-id="window.toggle.brushSettings" kind="static">
+    <shortcut>F5</shortcut>
+    <shortcut>Cmd+Opt+Shift+R</shortcut>
+  </command>
+  <command name="Levels…" pc-id="layer.newAdjustmentLayer.levels" kind="static">
+    <shortcut>Cmd+Opt+Shift+U</shortcut>
+  </command>
+  <command name="Blending Options…" pc-id="layer.layerStyle.blendingOptions" kind="static">
+    <shortcut>Cmd+Opt+Shift+D</shortcut>
+  </command>
+  <command name="Duplicate Layer…" pc-id="layer.duplicate" kind="static">
+    <shortcut>Cmd+Opt+Shift+J</shortcut>
+  </command>
+  <command name="Reveal Selection" pc-id="layer.layerMask.revealSelection" kind="static">
+    <shortcut>Cmd+Opt+Shift+N</shortcut>
+  </command>
+  <tool name="Crop Tool" pc-id="tools.select.crop">C</tool>
+</photoshop-keyboard-shortcuts>
